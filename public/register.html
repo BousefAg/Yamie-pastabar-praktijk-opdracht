@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Account aanmaken – Yamie Pastabar</title>
+</head>
+<body class="auth-page">
+  <h1>Klantaccount aanmaken</h1>
+  <form id="register-form">
+    <input type="email" id="email" placeholder="E-mailadres" required />
+    <input type="password" id="password" placeholder="Wachtwoord (min. 8 tekens)" minlength="8" required />
+    <button type="submit">Registreren</button>
+    <p id="error"></p>
+  </form>
+  <p>Al een account? <a href="/login.html">Inloggen</a> · <a href="/index.html">Terug naar menu</a></p>
+
+  <script>
+    document.getElementById("register-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const errorEl = document.getElementById("error");
+      errorEl.textContent = "";
+
+      const res = await fetch("/api/auth/register", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify({
+          email: document.getElementById("email").value,
+          password: document.getElementById("password").value,
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        errorEl.textContent = data.error || "Registreren mislukt";
+        return;
+      }
+      window.location.href = "/index.html";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Eigenaar – Yamie Pastabar</title>
+</head>
+<body class="staff-page">
+  <h1>Eigenaar dashboard</h1>
+  <p><a href="/index.html">Menu</a> · <button id="logout-btn" type="button">Uitloggen</button></p>
+
+  <section class="manager-block" aria-labelledby="menu-heading">
+    <h2 id="menu-heading">Menu beheren</h2>
+    <p id="menu-status" class="manager-status" role="status" aria-live="polite"></p>
+
+    <form id="category-form" class="manager-form">
+      <h3>Categorie toevoegen</h3>
+      <label for="category-name">Naam van de categorie</label>
+      <div class="manager-inline">
+        <input id="category-name" type="text" maxlength="80" required />
+        <button type="submit">Categorie toevoegen</button>
+      </div>
+    </form>
+
+    <form id="menu-item-form" class="manager-form">
+      <h3 id="item-form-heading">Gerecht toevoegen</h3>
+      <label for="item-category">Categorie</label>
+      <select id="item-category" required></select>
+      <label for="item-name">Naam</label>
+      <input id="item-name" type="text" maxlength="120" required />
+      <label for="item-description">Beschrijving</label>
+      <textarea id="item-description" maxlength="500" rows="3"></textarea>
+      <label for="item-price">Prijs in euro's</label>
+      <input id="item-price" type="number" min="0" step="0.01" required />
+      <label for="item-image">Afbeelding URL (optioneel)</label>
+      <input id="item-image" type="url" />
+      <div class="manager-inline">
+        <button id="item-submit" type="submit">Gerecht toevoegen</button>
+        <button id="item-cancel" type="button" class="secondary-button" hidden>Annuleren</button>
+      </div>
+    </form>
+
+    <div id="menu-manager" class="menu-manager"></div>
+  </section>
+
+  <section class="manager-block" aria-labelledby="staff-heading">
+    <h2 id="staff-heading">Personeelsaccount aanmaken</h2>
+    <form id="staff-form" class="manager-form staff-form">
+      <label for="staff-email">E-mailadres medewerker</label>
+      <input type="email" id="staff-email" required />
+      <label for="staff-password">Tijdelijk wachtwoord (min. 8)</label>
+      <input type="password" id="staff-password" minlength="8" required />
+      <label for="staff-role">Rol</label>
+      <select id="staff-role">
+        <option value="kitchen">Keuken</option>
+        <option value="courier">Bezorger</option>
+      </select>
+      <button type="submit">Account aanmaken</button>
+      <p id="staff-status" class="manager-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <script src="owner.js" defer></script>
+</body>
+</html>

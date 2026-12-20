@@ -1,0 +1,143 @@
+{
+  "restaurant": {
+    "naam": "Yamie Pastabar Nieuw-West",
+    "adres": {
+      "straatnaam": "Brisselkerkstraat 17H",
+      "post_code": "1069ZL",
+      "stad": "Amsterdam"
+    },
+    "beoordeling": 4.7,
+    "reviews": "190+",
+    "bezorg_tijd": "45-60",
+    "pick_up_tijd": "15",
+    "bestelling_minimum": 0,
+    "tarieven": {
+      "service_tarief": "4,5% (€ 0,00 - € 0,99)",
+      "kleine_bestalling_tarief": "€ 0,00 - € 2,99",
+      "statiegeld": 0.15
+    }
+  },
+  "currency": "EUR",
+  "categories": [
+    {
+      "name": "Pasta",
+      "items": [
+        {
+          "name": "Pasta scampi pomodoro",
+          "price": 16.5,
+          "price_display": "€ 16,50",
+          "description": "Tomatensaus, garnalen, spinazie en cherrytomaatjes",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/8ed44304ecb4badf5cc7bf50a06d256d"
+        },
+        {
+          "name": "Pasta scampi spinaci",
+          "price": 17.25,
+          "price_display": "€ 17,25",
+          "description": "Roomsaus, garnalen, pesto, spinazie, uien en paprika",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/39e4bae19f5b7edce0d3a4bd26b6f10c"
+        },
+        {
+          "name": "Stel je eigen pasta samen",
+          "price": 13.99,
+          "price_display": "vanaf € 13,99",
+          "description": "Stel je eigen pasta samen: kies je pastasoort, saus en toppings.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/9cbb8b52008538ee906c6f1319b88be6"
+        },
+        {
+          "name": "Pasta arrabiata",
+          "price": 16.5,
+          "price_display": "€ 16,50",
+          "description": "Tomatensaus, garnalen, spinazie en cherrytomaatjes",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/366ac148f4a4dfc34c9b4545b3c482bc"
+        },
+        {
+          "name": "Pasta veggie speciale",
+          "price": 15.35,
+          "price_display": "15,35",
+          "description": "Roomsaus, champignons, paprika, uien, cherrytomaatjes en spinazie",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/3e6371f9b386d5bcb976d622ce9688df"
+        },
+        {
+          "name": "Marry Me Chicken Pasta",
+          "price": 18.93,
+          "price_display": "€ 18,93",
+          "description": "Penne in een romige roomtomatensaus met kip, spinazie en gesmolten mozzarella.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/v1/nl/dishes/brg_ta-nl-order-iq/842af34f8e64828c803e68fb6cfefd22"
+        }
+      ]
+    },
+    {
+      "name": "Dranken",
+      "items": [
+        {
+          "name": "Coca-Cola Zero",
+          "price": 2.99,
+          "price_display": "€ 2,99",
+          "description": "Blikje 33cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/f2d25447bd072bd84cc671adf858d168"
+        },
+        {
+          "name": "Fanta Orange",
+          "price": 2.99,
+          "price_display": "€ 2,99",
+          "description": "Blikje 33cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/81d5f6f334dad4eba4954c5003ed5ecd"
+        },
+        {
+          "name": "Fernandes Cherry Bouquet Sparkling Lemonade",
+          "price": 2.99,
+          "price_display": "€ 2,99",
+          "description": "Blikje 33cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/5316dececfeb135e86810db089ca6c8d"
+        },
+        {
+          "name": "Lipton Ice Tea Green",
+          "price": 3.14,
+          "price_display": "€ 3,14",
+          "description": "Blikje 33cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/4ddb7d8e7ea187879d6afd9ea92c1728"
+        },
+        {
+          "name": "Redbull Sugar free",
+          "price": 3.5,
+          "price_display": "€ 3,50",
+          "description": "Blikje 25cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/d4de9e1d9de96392988bba7060fd52e9"
+        },
+        {
+          "name": "Redbull watermeloen",
+          "price": 3.5,
+          "price_display": "€ 3,50",
+          "description": "Blikje 25cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/b6fd762c1a05598f37525898626768f9"
+        },
+        {
+          "name": "Spa Blauw",
+          "price": 2.99,
+          "price_display": "€ 2,99",
+          "description": "Flesje 50cl.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/44205857239dd1d5be8ed59c6e9f8b11"
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Tiramisù alla Fragola",
+          "price": 6.75,
+          "price_display": "€ 6,75",
+          "description": "Aardbeien smaak",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/6810ffab8edbc7cc719054ee592c1074"
+        },
+        {
+          "name": "Tiramisù Sbagliato",
+          "price": 6.75,
+          "price_display": "€ 6,75",
+          "description": "Karamel/melktoffee.",
+          "image_url": "https://just-eat-prod-eu-res.cloudinary.com/image/upload/c_thumb,w_120/f_auto/q_auto/dpr_1.0/v1/nl/dishes/brg_ta-nl-order-iq/79086ed1bc95b4a095d3d9972f5c53f0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Inloggen – Yamie Pastabar</title>
+</head>
+<body class="auth-page">
+  <h1>Inloggen</h1>
+  <form id="login-form">
+    <input type="email" id="email" placeholder="E-mailadres" required />
+    <input type="password" id="password" placeholder="Wachtwoord" required />
+    <button type="submit">Inloggen</button>
+    <p id="error"></p>
+  </form>
+  <p>Nog geen klantaccount? <a href="/register.html">Registreren</a> · <a href="/index.html">Terug naar menu</a></p>
+
+  <script>
+    document.getElementById("login-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const errorEl = document.getElementById("error");
+      errorEl.textContent = "";
+
+      const res = await fetch("/api/auth/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify({
+          email: document.getElementById("email").value,
+          password: document.getElementById("password").value,
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        errorEl.textContent = data.error || "Inloggen mislukt";
+        return;
+      }
+
+      const routes = {
+        owner: "/owner.html",
+        kitchen: "/kitchen.html",
+        courier: "/courier.html",
+        customer: "/index.html",
+      };
+      window.location.href = routes[data.role] || "/index.html";
+    });
+  </script>
+</body>
+</html>

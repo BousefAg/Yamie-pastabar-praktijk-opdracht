@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="menu.js" defer></script>
+  <script src="inloggen.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Bezorger – Yamie Pastabar</title>
+</head>
+<body>
+  <div id="auth-bar"></div>
+  
+  <script>
+    async function initAuthBar() {
+      const bar = document.getElementById("auth-bar");
+      const res = await fetch("/api/auth/me", { credentials: "include" });
+  
+      if (!res.ok) {
+        bar.innerHTML = `
+          <span>Niet ingelogd</span>
+          <span><a href="/login.html">Inloggen</a> · <a href="/register.html">Registreren</a></span>
+        `;
+        return;
+      }
+  
+      const user = await res.json();
+      const roleLink =
+        user.role === "courier" ? `<a href="/index.html">Menu</a> · ` : "";
+  
+      bar.innerHTML = `
+        <span>Ingelogd als <strong>${user.email}</strong> (${user.role})</span>
+        <span>${roleLink}<button id="logout-btn" type="button">Uitloggen</button></span>
+      `;
+  
+      document.getElementById("logout-btn").addEventListener("click", async () => {
+        const logout = await fetch("/api/auth/logout", { method: "POST", credentials: "include" });
+        if (!logout.ok) {
+          alert("Uitloggen is niet gelukt. Probeer het opnieuw.");
+          return;
+        }
+        window.location.href = "/index.html";
+      });
+    }
+  
+    initAuthBar();
+  </script>
+</body>
+</html>
